@@ -123,12 +123,7 @@ same checks by hand.
 
 ## Credit
 
-Built on ideas from two MIT LinkedIn projects:
-[linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill)
-by Jake Schincariol (short commands, the runnable humanizer, which this adapts)
-and [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) by Serge
-Bulaev (memory that survives updates, the yes rule for learned rules, the
-untrusted-content rule, the interviewer and story bank, multi-app install).
+Ideas from [linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) by Jake Schincariol (the humanizer is adapted from it, see `LICENSE`) and [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) by Serge Bulaev, both MIT.
 
 ## License
 
