@@ -456,6 +456,15 @@ def _():
     return "never changes your wording" in t and "by line" in t, ""
 
 
+@ev("S8", "PM", "skills log every choice to choices.md, and write rules.md only after a yes")
+def _():
+    t = read(SKILLS[0])
+    g = re.search(r"## Ground rules.*", t, re.S).group(0)
+    ok = ("choices.md" in g and "needs no yes" in g and 'only\n  after a plain "yes"' in g
+          and "choices.md" in read(os.path.join(ROOT, "README.md")))
+    return ok, ""
+
+
 @ev("P1", "PM", "README says how this differs from sergebulaev/x-skills")
 def _():
     r = read(os.path.join(ROOT, "README.md"))

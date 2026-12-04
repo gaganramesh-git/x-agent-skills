@@ -74,7 +74,8 @@ Your voice, stories and learned rules live in `~/.x-skills/` (or
 | --- | --- |
 | `voice.md` | how you sound, your positions, your 3 pillars, what's off limits |
 | `stories.md` | real numbers and stories. Skills never invent one; missing facts come back as `{{your number}}` |
-| `rules.md` | rules learned from your edits, added **only after you say yes** |
+| `choices.md` | a log of the options you pick, turn down or edit, written as you go |
+| `rules.md` | rules learned from those choices, added **only after you say yes** |
 | `plan.md` | this week's plan |
 
 ## The humanizer
