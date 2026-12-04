@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "total": 100,
+  "note": "Score honestly. Most first-pass X profiles land between 35 and 55.",
+  "items": [
+    {"id": "bio", "points": 20, "full_marks": "Uses the 160 characters to say who it is for and what they get, with one piece of proof. Not a list of job titles, not emoji soup, not 'Opinions my own'."},
+    {"id": "pinned", "points": 15, "full_marks": "Pinned post is the best proof of what the bio promises: a top thread or result, under 6 months old. Not an old launch, not empty."},
+    {"id": "post_focus", "points": 15, "full_marks": "At least 7 of the last 10 original posts sit inside 3 clear topics that match the bio."},
+    {"id": "header", "points": 10, "full_marks": "1500x500 header with one line of positioning or proof, readable on mobile where the avatar covers the bottom left. Not the default, not a random photo."},
+    {"id": "photo", "points": 8, "full_marks": "Face, close crop, high contrast, recognisable at 40px in a reply. Logo only for a brand account."},
+    {"id": "link", "points": 8, "full_marks": "Website field points to one next step (newsletter, booking, product), not a link-in-bio list of twelve things."},
+    {"id": "cadence", "points": 8, "full_marks": "Posted on at least 4 of the last 7 days."},
+    {"id": "replies", "points": 7, "full_marks": "Replies tab shows real replies to people in the niche in the last week, not only 'thanks!'."},
+    {"id": "name", "points": 6, "full_marks": "Real name, or name plus a short descriptor a stranger can parse in a reply. Within 50 characters, no more than one emoji."},
+    {"id": "location", "points": 3, "full_marks": "Location field is either a real city or used for something useful (time zone, 'DMs open for X'). Not a joke nobody gets."}
+  ]
+}

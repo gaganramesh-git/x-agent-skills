@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "note": "20 hook formulas for X. On a standard post the whole post is the hook; on a thread or long post it is the first ~280 characters. Each has a template, an example, what it is for, and how it gets ruined. Add your own.",
+  "rules": [
+    "One idea per post.",
+    "The first 8 words carry it. Cut every word before the interesting one.",
+    "Numbers beat adjectives: '$4,200' beats 'a lot'.",
+    "If the hook works with anyone else's name on it, it is not the user's hook.",
+    "Never promise what the post does not deliver; quote-dunks find you."
+  ],
+  "hooks": [
+    {"id": 1, "name": "Contrarian", "template": "{common advice} is why {bad outcome}.", "example": "Posting daily is why your account is stuck.", "best_for": "Starting replies. Highest reply rate.", "trap": "Disagreeing with something nobody actually believes."},
+    {"id": 2, "name": "Number Reveal", "template": "I {did thing} for {N days}. {result}.", "example": "I sent 400 cold DMs in 30 days. 11 replied. 2 paid.", "best_for": "Experiments with a countable result.", "trap": "Round fake-looking numbers. 11 beats 10."},
+    {"id": 3, "name": "Receipt", "template": "{metric} went from {A} to {B} after {one change}.", "example": "Churn went from 9% to 4% after we killed the free plan.", "best_for": "Proof posts, pinned candidates.", "trap": "Hiding the change to force a thread click."},
+    {"id": 4, "name": "Mistake", "template": "I {did wrong thing} for {time}. It cost {specific cost}.", "example": "I priced by the hour for 3 years. It cost me roughly $90k.", "best_for": "Trust. People reply with their own.", "trap": "A humblebrag dressed as a mistake."},
+    {"id": 5, "name": "Before / After", "template": "{time} ago: {before}.\nToday: {after}.", "example": "2 years ago: 0 users, $3k in savings.\nToday: 1,900 paying customers.", "best_for": "Milestones.", "trap": "No hint of what changed in between."},
+    {"id": 6, "name": "Specific List", "template": "{N} {things} I'd {do} if I started {X} today:", "example": "5 things I'd do if I started a newsletter today:", "best_for": "Threads. Bookmark magnets.", "trap": "Items anyone could write. Each one needs a detail only you know."},
+    {"id": 7, "name": "Hot Definition", "template": "{term} is just {plain, slightly provocative definition}.", "example": "Product-market fit is just people being annoyed when your app is down.", "best_for": "Quotable one-liners.", "trap": "Too clever to be true."},
+    {"id": 8, "name": "Observed Pattern", "template": "Every {group} I've seen {succeed/fail} does {one thing}.", "example": "Every solo founder I know who hit $10k MRR answered support themselves.", "best_for": "Authority without bragging.", "trap": "'Every' when you have seen three."},
+    {"id": 9, "name": "Unpopular Truth", "template": "Nobody wants to hear this, but {truth}.", "example": "Nobody wants to hear this, but your landing page is fine. Your offer isn't.", "best_for": "Replies and quotes.", "trap": "Overused opener. Only use when the truth is genuinely unwelcome."},
+    {"id": 10, "name": "Tiny Story", "template": "{Time}, {person} {did something unexpected}. {What it taught}.", "example": "Yesterday a customer cancelled and paid us $50 to explain why. Best $50 of the year.", "best_for": "Warmth, reach outside the niche.", "trap": "A lesson bolted on at the end in a different voice."},
+    {"id": 11, "name": "Question Only You Could Ask", "template": "{Specific question from your exact situation}?", "example": "If your first 100 users all came from one Reddit thread, is that a channel or luck?", "best_for": "Replies from peers.", "trap": "Generic questions ('What's your favorite tool?')."},
+    {"id": 12, "name": "Screenshot Caption", "template": "{One line that tells people what to look at in the image}.", "example": "Look at the date on the first invoice.", "best_for": "Media posts; the image does the work.", "trap": "Captions that describe the image instead of pointing at the detail."},
+    {"id": 13, "name": "Comparison", "template": "{A} {does X}. {B} {does Y}. {Which wins and why, one line}.", "example": "Big teams ship features. Small teams ship fixes. Customers notice fixes.", "best_for": "Positioning.", "trap": "A false binary with no reason."},
+    {"id": 14, "name": "How I'd Do It", "template": "How I'd {get result} with {constraint}:", "example": "How I'd get the first 1,000 followers with no audience and 30 minutes a day:", "best_for": "Threads.", "trap": "Advice you have not done yourself."},
+    {"id": 15, "name": "Status Update", "template": "{Project}, day/month {N}: {one honest number}.", "example": "Building in public, month 7: $2,140 MRR, 3 churned this week.", "best_for": "Building in public series.", "trap": "Only posting the good months."},
+    {"id": 16, "name": "Myth / Fact", "template": "Myth: {belief}.\nReality: {what you saw}.", "example": "Myth: you need a big audience to sell.\nReality: our first $10k came from 212 followers.", "best_for": "Teaching with proof.", "trap": "The 'reality' with no number."},
+    {"id": 17, "name": "Permission", "template": "You're allowed to {thing people feel guilty about}.", "example": "You're allowed to ship the ugly version.", "best_for": "Reposts and likes.", "trap": "Empty motivation with no context; add one line of why."},
+    {"id": 18, "name": "Prediction", "template": "In {timeframe}, {specific, checkable prediction}.", "example": "By 2028, most support tickets will be closed before a human sees them.", "best_for": "Debate.", "trap": "Vague predictions nobody can hold you to."},
+    {"id": 19, "name": "Two-Line Punch", "template": "{Setup}.\n{Twist}.", "example": "Spent 6 months on the onboarding.\nUsers skip it.", "best_for": "Pure reach; works in any niche.", "trap": "A twist you can see coming."},
+    {"id": 20, "name": "Teardown", "template": "{Known thing} works because of {non-obvious reason}. Here's how:", "example": "Duolingo's streaks work because losing one feels worse than missing a lesson. Here's the design:", "best_for": "Threads in design, marketing, product.", "trap": "Explaining the obvious reason."}
+  ]
+}

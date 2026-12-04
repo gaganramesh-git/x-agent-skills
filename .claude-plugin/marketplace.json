@@ -1,0 +1,16 @@
+{
+  "name": "x-agent-skills",
+  "owner": { "name": "gaganramesh-git", "url": "https://github.com/gaganramesh-git" },
+  "metadata": { "description": "Open-source X (Twitter) skills for Claude and other agents." },
+  "plugins": [
+    {
+      "name": "x-agent-skills",
+      "source": "./",
+      "description": "Ten skills that run an X (Twitter) account in your voice: posts from 20 hook formulas, threads, replies, DMs, profile score, weekly plan, repurposing, analytics audit, voice interview, and a local humanizer that cleans drafts and checks X's 280-character count. You post; nothing is automated.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/gaganramesh-git/x-agent-skills",
+      "category": "productivity"
+    }
+  ]
+}
