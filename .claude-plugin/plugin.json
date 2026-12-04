@@ -1,7 +1,7 @@
 {
   "name": "x-agent-skills",
   "description": "Ten skills that run an X (Twitter) account in your voice: posts from 20 hook formulas, threads, replies, DMs, profile score, weekly plan, repurposing, analytics audit, voice interview, and a local humanizer that cleans drafts and checks X's 280-character count. You post; nothing is automated.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": { "name": "gaganramesh-git", "url": "https://github.com/gaganramesh-git" },
   "homepage": "https://github.com/gaganramesh-git/x-agent-skills",
   "repository": "https://github.com/gaganramesh-git/x-agent-skills",
