@@ -1,7 +1,7 @@
 ---
 name: x-post
 description: >-
-  Turn one idea into a single X post: three hook options from 20 formulas, one
+  Turn one idea into a single X post: three hook options from 28 formulas, one
   full draft under 280 characters (or a Premium long post), cleaned before you
   see it. Also takes a viral post apart to name the formula it used. Use when
   the user says "write a tweet", "post about X", "turn this into a tweet",

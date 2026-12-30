@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
-  "note": "20 hook formulas for X. On a standard post the whole post is the hook; on a thread or long post it is the first ~280 characters. Each has a template, an example, what it is for, and how it gets ruined. Add your own.",
+  "version": "1.1",
+  "note": "28 hook formulas for X. On a standard post the whole post is the hook; on a thread or long post it is the first ~280 characters. Each has a template, an example, what it is for, and how it gets ruined. Add your own.",
   "rules": [
     "One idea per post.",
     "The first 8 words carry it. Cut every word before the interesting one.",
@@ -28,6 +28,14 @@
     {"id": 17, "name": "Permission", "template": "You're allowed to {thing people feel guilty about}.", "example": "You're allowed to ship the ugly version.", "best_for": "Reposts and likes.", "trap": "Empty motivation with no context; add one line of why."},
     {"id": 18, "name": "Prediction", "template": "In {timeframe}, {specific, checkable prediction}.", "example": "By 2028, most support tickets will be closed before a human sees them.", "best_for": "Debate.", "trap": "Vague predictions nobody can hold you to."},
     {"id": 19, "name": "Two-Line Punch", "template": "{Setup}.\n{Twist}.", "example": "Spent 6 months on the onboarding.\nUsers skip it.", "best_for": "Pure reach; works in any niche.", "trap": "A twist you can see coming."},
-    {"id": 20, "name": "Teardown", "template": "{Known thing} works because of {non-obvious reason}. Here's how:", "example": "Duolingo's streaks work because losing one feels worse than missing a lesson. Here's the design:", "best_for": "Threads in design, marketing, product.", "trap": "Explaining the obvious reason."}
+    {"id": 20, "name": "Teardown", "template": "{Known thing} works because of {non-obvious reason}. Here's how:", "example": "Duolingo's streaks work because losing one feels worse than missing a lesson. Here's the design:", "best_for": "Threads in design, marketing, product.", "trap": "Explaining the obvious reason."},
+    {"id": 21, "name": "Stop / Instead", "template": "Stop {common habit}. {Do this} instead.", "example": "Stop writing release notes from memory. Read the diff out loud instead.", "best_for": "One concrete tip people can use today.", "trap": "Scolding people for something they don't do, or hiding the 'instead' behind a link."},
+    {"id": 22, "name": "Copy My Setup", "template": "My {exact thing}, copy it: {the thing}", "example": "My whole pre-launch checklist, copy it: 9 lines, one text file.", "best_for": "Bookmarks. Works best with a file or a screenshot.", "trap": "Making people comment or follow to get it. Put the thing in the post."},
+    {"id": 23, "name": "Field Report", "template": "I let {tool or method} do {real task} for {time}. {What held up}. {What broke}.", "example": "I let an agent triage our bug inbox for 2 weeks. It got the duplicates right and the severity wrong.", "best_for": "Tool and AI posts. The part that broke is why people trust it.", "trap": "All praise, no failure. That reads as an ad."},
+    {"id": 24, "name": "Replacement", "template": "I replaced {paid or heavy thing} with {free or small thing}. {What I lost}.", "example": "I replaced a $49/month dashboard with one SQL query and a cron job. I miss the charts.", "best_for": "Builders and anyone watching costs.", "trap": "Leaving out what the old thing did better."},
+    {"id": 25, "name": "Famous Last Words", "template": "\"{what someone said just before}\"\n{what happened next}", "example": "\"It's just a small change.\"\n4 hours later we were restoring from backup.", "best_for": "Reach through shared pain. Everyone has one.", "trap": "A made-up quote. Use one you said or heard."},
+    {"id": 26, "name": "Read It For You", "template": "I read {long or dull thing} so you don't have to. {The one surprising part}.", "example": "I read all 61 pages of the app store rules. Page 14 is the one that gets people rejected.", "best_for": "Threads, and borrowing interest from a known name.", "trap": "A summary with no surprise in it, or not having read it all."},
+    {"id": 27, "name": "The Leak", "template": "Your {thing} loses {people or money} at {exact spot}.", "example": "Your signup loses people at the phone number field.", "best_for": "Readers check their own product straight away. Good for selling a service.", "trap": "A vague spot ('your funnel'). Name the screen, line or step."},
+    {"id": 28, "name": "Near Miss", "template": "I almost {costly thing}. {Small thing} stopped me.", "example": "I almost spent a month on dark mode. One support email stopped me.", "best_for": "Decision stories. Lighter than a Mistake post.", "trap": "No real stakes, or never saying what the small thing was."}
   ]
 }

@@ -465,6 +465,25 @@ def _():
     return ok, ""
 
 
+@ev("S9", "QA", "hook formulas are complete, unique, pass our own humanizer, and match every documented count")
+def _():
+    hooks = json.loads(read(os.path.join(ROOT, "skills", "x-post", "hooks.json")))["hooks"]
+    bad = [h.get("name") for h in hooks
+           if not all(h.get(k) for k in ("id", "name", "template", "example", "best_for", "trap"))]
+    for h in hooks:
+        rep = humanize.humanize(h["example"], LEX)[1]
+        if rep["rewrite"] or rep["structures"]:
+            bad.append((h["name"], rep["rewrite"], rep["structures"]))
+    if len({h["name"] for h in hooks}) != len(hooks) or [h["id"] for h in hooks] != list(range(1, len(hooks) + 1)):
+        bad.append("duplicate name or broken id order")
+    for f in ("README.md", "skills/x-post/SKILL.md", "skills/x-post/hooks.json", ".claude-plugin/plugin.json",
+              ".claude-plugin/marketplace.json", ".codex-plugin/plugin.json"):
+        said = re.findall(r"(\d+)(?: hook)? formulas", read(os.path.join(ROOT, f)))
+        if not said or set(said) != {str(len(hooks))}:
+            bad.append((f, said))
+    return not bad, str(bad)
+
+
 @ev("P1", "PM", "README says how this differs from sergebulaev/x-skills")
 def _():
     r = read(os.path.join(ROOT, "README.md"))

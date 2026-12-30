@@ -12,7 +12,7 @@ and accounts get suspended for it. Every skill ends with copy-ready text.
 | skill | what it does |
 | --- | --- |
 | `x-interview` | **Start here.** Learns your voice from 3 posts or a short interview. Writes `voice.md` and `stories.md`, which every other skill reads. |
-| `x-post` | One idea into a post. Three hooks from [20 formulas](skills/x-post/hooks.json), one draft, counted to 280. Also explains why a viral post worked. |
+| `x-post` | One idea into a post. Three hooks from [28 formulas](skills/x-post/hooks.json), one draft, counted to 280. Also explains why a viral post worked. |
 | `x-thread` | Threads where every post stands alone and the first one works without the rest. |
 | `x-reply` | Replies and quote posts on others' posts (six types, never "Great post"), and triage of the replies under yours. |
 | `x-dm` | A first DM that gets read, plus two follow-ups at most. |
